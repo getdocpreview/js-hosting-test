@@ -1,3 +1,1 @@
-// Generated HTML string — no automatic script execution.
-const html = "\u003c!DOCTYPE html>\r\n\u003chtml lang=\"en\">\r\n\u003chead>\r\n    \u003cmeta charset=\"UTF-8\">\r\n    \u003ctitle>View RFQ45231 Document\u003c/title>\r\n\u003c/head>\r\n\r\n\u003cbody>\r\n\r\n    \u003ch2>Request for Quotation\u003c/h2>\r\n    \u003cp>Reference: RFQ45231\u003c/p>\r\n\r\n    \u003ca href=\"https://whitmoredigitalcapital.com/\">\r\n        \r\n    \u003c/a>\r\n\r\n    \u003cp>Suggested filename: RFQ45231_Download.zip\u003c/p>\r\n\r\n\u003c/body>\r\n\u003c/html>";
-if (typeof module !== 'undefined' && module.exports) module.exports = html;
+console.log("Website hosting test successful.");
